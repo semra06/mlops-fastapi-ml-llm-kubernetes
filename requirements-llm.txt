@@ -1,0 +1,10 @@
+fastapi==0.103.2
+uvicorn==0.23.2
+typing-extensions>=4.8.0
+
+langchain==0.2.11
+langchain-google-genai==1.0.7
+
+sqlmodel==0.0.16
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
