@@ -53,24 +53,8 @@ The project reflects real-world ML/LLM deployment challenges and solutions, not 
         │   - Stores predictions & LLM results                 │
         └──────────────────────────────────────────────────────┘
 
-#####################################################################
-.
-├── main_ml.py                # FastAPI ML app
-├── main_llm.py               # FastAPI LLM app
-├── routers/
-│   ├── iris.py               # ML endpoint
-│   └── llm.py                # LLM endpoint
-├── models.py                 # SQLModel & Pydantic schemas
-├── database.py               # DB connection & session
-├── train_iris.py             # Local ML training
-├── saved_models_ml/          # Trained ML models (.pkl)
-├── requirements-ml.txt       # ML API dependencies
-├── requirements-llm.txt      # LLM API dependencies
-├── Dockerfile.ml             # ML API Dockerfile
-├── Dockerfile.llm            # LLM API Dockerfile
-├── yaml/                     # Kubernetes manifests
-└── README.md
-#####################################################################
+
+<img width="581" height="355" alt="image" src="https://github.com/user-attachments/assets/79e7e324-bdba-400c-99da-d9470a9a3772" />
 
 ML Model Training (Local Only)
 
