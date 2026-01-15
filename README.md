@@ -15,43 +15,8 @@ Persisting results into PostgreSQL
 The project reflects real-world ML/LLM deployment challenges and solutions, not a toy setup.
 
 🧠 Project Architecture
-                    ┌──────────────────────────────┐
-                    │        Local Machine          │
-                    │                              │
-                    │  ML Training (scikit-learn)  │
-                    │  └── train_iris.py           │
-                    │                              │
-                    │  Trained Models              │
-                    │  └── saved_models_ml/*.pkl  │
-                    └───────────────┬──────────────┘
-                                    │
-                         Docker Build (Inference)
-                                    │
-        ┌───────────────────────────▼───────────────────────────┐
-        │                      Docker Images                     │
-        │                                                       │
-        │   ml-api (FastAPI)          llm-api (FastAPI)         │
-        │   ├── /health               ├── /health               │
-        │   ├── /prediction/iris      ├── /product-review       │
-        │   └── scikit-learn model    └── LLM (LangChain)       │
-        └───────────────┬───────────────────┬──────────────────┘
-                        │                   │
-                 Kubernetes (Minikube Cluster)
-                        │
-        ┌───────────────▼──────────────────────────────────────┐
-        │                    Kubernetes                        │
-        │                                                      │
-        │  Deployments:                                        │
-        │   - ml-api                                          │
-        │   - llm-api                                         │
-        │                                                      │
-        │  Services (NodePort):                                 │
-        │   - ml-api :8000                                     │
-        │   - llm-api :8000                                    │
-        │                                                      │
-        │  PostgreSQL (Stateful Service)                        │
-        │   - Stores predictions & LLM results                 │
-        └──────────────────────────────────────────────────────┘
+     <img width="571" height="683" alt="image" src="https://github.com/user-attachments/assets/29eb8f0b-3658-4efb-bca3-bbe4682de0ae" />
+
 
 
 <img width="581" height="355" alt="image" src="https://github.com/user-attachments/assets/79e7e324-bdba-400c-99da-d9470a9a3772" />
